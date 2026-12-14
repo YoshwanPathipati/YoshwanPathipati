@@ -26,10 +26,10 @@ I build software where **cloud security** and **applied AI** meet: local LLM pip
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| 🎤 **[WhisperKey](https://github.com/YoshwanPathipati/whisperkey)** | Free, open-source Wispr Flow alternative. Hold a key, speak, and clean formatted text is typed at your cursor in any Windows app. Speech-to-text and LLM cleanup run fully on-device: no cloud, no subscription, no audio leaves the machine. | Python · faster-whisper · CUDA · Ollama · Win32 |
-| 🪶 **[QuillKey](https://github.com/YoshwanPathipati/quillkey)** | Private, system-wide writing assistant for Windows. Reads any text field through UI Automation, underlines grammar and style issues in place, and rewrites text with a local LLM. 100% localhost. | Python · FastAPI · LanguageTool · Ollama · SQLite · Docker |
-| 🛡️ **[CloudGuard](https://yoshwanpathipati.com)** | Terraform-provisioned AWS environment (VPC, EC2, S3, IAM) wired to GuardDuty, Inspector and Security Hub, mapping findings to NIST 800-53 controls on a React dashboard. tfsec runs in GitHub Actions on every push so insecure infrastructure never merges. | Terraform · AWS · Security Hub · GitHub Actions · React |
-| 📞 **[AI Restaurant Phone Assistant](https://yoshwanpathipati.com)** | Phone agent that answers restaurant calls, handles FAQs and books reservations on its own, with an owner dashboard for live call logs, transcripts and analytics. | Twilio · LLM API · Flask · React |
+| 🎤 **[WhisperKey](https://github.com/YoshwanPathipati/whisperkey)** | Free, open-source Wispr Flow alternative. Hold a key, speak, and clean formatted text is typed at your cursor in any Windows app. Speech-to-text and LLM cleanup run fully on-device. Unit-tested in Windows CI. | Python · faster-whisper · CUDA · Ollama · Win32 |
+| 🪶 **[QuillKey](https://github.com/YoshwanPathipati/quillkey)** | Private, system-wide writing assistant for Windows. Reads any text field through UI Automation, underlines grammar and style issues in place, and rewrites text with a local LLM. Its localhost API is origin-locked against malicious web pages, with tests and a [threat model](https://github.com/YoshwanPathipati/quillkey/blob/master/SECURITY.md). | Python · FastAPI · LanguageTool · Ollama · SQLite · Docker |
+| 🛡️ **CloudGuard**<br/><sub>[case study](https://yoshwanpathipati.com)</sub> | Terraform-provisioned AWS environment (VPC, EC2, S3, IAM) wired to GuardDuty, Inspector and Security Hub, mapping findings to NIST 800-53 controls on a React dashboard. tfsec in GitHub Actions blocks merges that fail its checks. | Terraform · AWS · Security Hub · GitHub Actions · React |
+| 📞 **AI Restaurant Phone Assistant**<br/><sub>[case study](https://yoshwanpathipati.com)</sub> | Phone agent that answers restaurant calls, handles FAQs and books reservations on its own, with an owner dashboard for live call logs, transcripts and analytics. | Twilio · LLM API · Flask · React |
 
 ## 💼 Experience
 
@@ -43,11 +43,8 @@ I build software where **cloud security** and **applied AI** meet: local LLM pip
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 
 **Cloud &amp; Security**<br/>
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
@@ -56,19 +53,14 @@ I build software where **cloud security** and **applied AI** meet: local LLM pip
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat-square&logo=tenable&logoColor=white)
 
 **AI &amp; Backend**<br/>
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 ---
 
-<p align="center"><i>Building more over winter break. Follow along, or <a href="https://www.linkedin.com/in/yoshwan-pathipati">say hi on LinkedIn</a>.</i></p>
+<p align="center"><i>Open to 2027 new grad roles in software engineering, cloud security and applied AI. <a href="https://www.linkedin.com/in/yoshwan-pathipati">Let's talk on LinkedIn</a>.</i></p>
