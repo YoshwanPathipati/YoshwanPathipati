@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Software Engineer · Cloud Security &amp; AI</b><br/>
-  AWS Certified Solutions Architect · Virginia Tech CS '27 · Open to new grad roles
+  AWS Certified Solutions Architect – Associate · Virginia Tech CS '27 · Open to new grad roles
 </p>
 
 <p align="center">
